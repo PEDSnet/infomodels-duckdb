@@ -1,6 +1,6 @@
 certifi==2025.8.3
 charset-normalizer==3.4.3
-duckdb==1.4.0
+duckdb==2.0.1
 duckdb_engine==0.17.0
 greenlet==3.2.4
 idna==3.10
